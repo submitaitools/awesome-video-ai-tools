@@ -26,6 +26,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Pixop](https://www.pixop.com/)
 - [DeepAI](https://deepai.org/)
 - [Runway](https://runwayml.com/)
+- [Kling AI](https://kling.ai/)
 - [Synthesia](https://www.synthesia.io/)
 
 ---
@@ -135,6 +136,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Pictory](https://pictory.ai/)
 - [Lumen5](https://www.lumen5.com/)
 - [Runway](https://runwayml.com/)
+- [Kling AI](https://kling.ai/)
 
 ---
 
