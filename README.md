@@ -27,6 +27,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [DeepAI](https://deepai.org/)
 - [Runway](https://runwayml.com/)
 - [Synthesia](https://www.synthesia.io/)
+- [PoseLoop](https://poseloop.app/)
 
 ---
 
